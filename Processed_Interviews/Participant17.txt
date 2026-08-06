@@ -1,0 +1,32 @@
+Q1: Do you work for a local dev team or a distributed dev team?
+A: Distributed
+
+Q2: Do your teammates work from abroad?
+A: Half of them do, in Sweden
+
+Q3: Does your dev team adopt a specific dev methodology such as Agile?
+A: Yes, Agile
+
+Q4: What methodology?
+A: Scrum
+
+Q5: What do you understand as being a code smell?
+A: Code that was not very well written that in the future it could lead to poor understanding/maintenance
+
+Q6: Are you concerned about adding code smells to the source code you produce?
+A: Most of the time, yes, because I know it can cause issues in the future. Also, there's junior people in my team, so I make sure that they are learning properly.
+
+Q7: You said most of the time. In what situations you are not concerned about adding code smells to the source code?
+A: If it's a function that is very isolated from the rest of the project and if the fix for it would require a lot of work.
+
+Q8: Do you believe that your teammates share the same concern?
+A: They are less concerned because they are juniors. So they don't realize yet the issues that can be generated in the future.
+
+Q9: What do you believe they think about code smells?
+A: They might think that it is not important to get rid of them, especially if the application is working just fine.
+
+Q10: Do you use tools to detect code smells on the code you produce, consume or maintain?
+A: No
+
+Q11: Why not?
+A: When I joined the company, the project didn't use it. And we never discussed it afterwards

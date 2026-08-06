@@ -1,0 +1,28 @@
+Q1: Do you work for a local dev team or a distributed dev team?
+A: Distributed dev team.
+
+To elaborate a little more for the past 5 years I have been collaborating with international distributed teams on each project/company that I have been
+
+Q2: Do your teammates work from abroad?
+A: Yes from my México perspective, most of the teammates are either within the US or India, a few times we collaborated with Polish people but as you probably know the wider the timezone difference the more bottlenecks that you find whenever you need collaboration of each party.
+
+Q3: Does your dev team adopt a specific dev methodology such as Agile?
+A: Yes, in each of the instances previously described over the past 5 years, the teams always preached on Agile and Scrum particularly.
+
+Q4: What do you understand as being a code smell?
+A: The definition might vary but in simple terms is normally a miss practice in a pattern or approach to a solution, it can become technical debt or depending on the circumstances might be rejected by tools like sonar qube depending on the priority level that the warning trigger when the code is inspected if for some reason this isn't caught by the tech lead on a standard code review session.
+
+Q5: Are you concerned about adding code smells to the source code you produce?
+A: Yeah especially whenever you work with international teams this is a key factor in being reliable to the team and if you are sloppy or don't show the right interest in polishing your code you are sabotaging the end product and at the same time you're sabotaging your career.
+
+Q6: Do you believe that your teammates share the same concern?
+A: Most of the time I would say yes, but obviously the concern varies between each developer and probably their seniority level, obviously a junior might be more concerned because he's learning and doesn't have a lot of confidence in himself yet or it can go the other way, maybe he just lacks knowledge or understanding to be aware of bad practices in his code.
+
+Q7: Do you use tools to detect code smells on the code you produce, consume or maintain?
+A: I'm familiar with the use of sonar qube and configuring lint settings to review code on the fly while you are typing it.
+
+Q8: What linter(s) do you use?
+A: I think the one I have seen the most is ESLint
+
+Q9: You said you use linters to review code on the fly while you are producing code, but do you also run tools after the code is done and have to refactor it and/or in code you consume (for instance, from open source projects)?
+A: I think I have used already configured tools on the commit pipeline, I haven't joined a team where you build up from the ground a project and all the tools that it will use so I don't quite recall if they are just part of eslint that runs and checks for unused imports, code smells, and stuff like that before letting you commit your code or if its a different tool that prevents you from pushing the code into a branch until it has passed a few internal settings.  Also, I recall that in a particular project whenever you created a PR the PR branch was inspected by sonar qube, and obviously if the sonar qube wasn't greenlighted the PR wasn't going to be approved ever because it would be flagged as failed.

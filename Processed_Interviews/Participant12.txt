@@ -1,0 +1,23 @@
+Q1: Do you work for a local dev team or a distributed dev team?
+A: I am on a distributed dev team
+
+Q2: Do your teammates work from abroad?
+A: Yes, I have one present teammate who lives in Canada, but I have experience working with a primarily offshore team based in Brazil as well.
+
+Q3: Does your dev team adopt a specific dev methodology such as Agile?
+A: Yes, we use Kanban
+
+Q4: What do you understand as being a code smell?
+A: To my understanding, a code smell is a piece of code that is flagged as less than optimal and could be the starting point of a larger problem...it is good to mitigate these smells/issues earlier on before they get worse
+
+Q5: Are you concerned about adding code smells to the source code you produce?
+A: Yes, I'd say i'm mildly concerned because no one wants to publish potentially problematic code, but there are systems and programs in place at my present place of employment where code smells are identified early on, so it's easier to resolve earlier on
+
+Q6: Do you believe that your teammates share the same concern?
+A: I have no direct way to verify, as I'm still pretty new on the team, but based on their protocols, I'd say they are definitely aware when a code smell is identified
+
+Q7: You said previously that there are systems and programs in place where code smells are identified. What tools?
+A: My company uses SonarQube as a way to test company repos for code smells and test coverage as well (both for the entire codebase and newly pushed code)...I do not know what the corporate standards are for what is constituted as a "code smell" by SonarQube
+
+Q8: And do you run this tool while producing code, after the code is done and have to refactor it and/or in code you consume (for instance, from open source projects)?
+A: This tool is run in our CI pipeline for every single branch push within the repo...It can also be run manually from our GitHub repository...I'd say it is used both while producing and also when the code is done

@@ -1,0 +1,32 @@
+Q1: Do you work for a local dev team or a distributed dev team?
+A: What do you mean by distributed?
+
+Q2: If they all work in person or remotely.
+A: Distributed
+
+Q3: Do your teammates work from abroad?
+A: No
+
+Q4 Does your dev team adopt a specific dev methodology such as Agile?
+A: Yes, we use Agile
+
+Q5: Is there any specific methodology?
+A: Mainly Kanban, it depends on the methodology the client we are working with uses
+
+Q6: What do you understand as being a code smell?
+A: An indication that best development practices weren't applied
+
+Q7: Are you concerned about adding code smells to the source code you produce?
+A: Yes, when creating a new Pull Request we use SonarQube to highlight code smells and avoid deploying them
+
+Q8: Do you believe that your teammates share the same concern?
+A: I don't think so, most of the PR's have a bunch of code smells, they only pay attention to them because the deployment is blocked
+
+Q9: What do you believe they think about code smells?
+A: Most of the time they are details that can be ignored
+
+Q10: Do you use tools other than SonarQube to detect code smells on the code you produce, consume or maintain?
+A: SonarLint extension inside Visual Studio
+
+Q11: Do you run these tools while producing code, after the code is done and have to refactor it and/or in code you consume (for instance, from open source projects)?
+A: SonarLint while producing the code, but the vast majority of the devs only identify the code smell after the code is done via SonarQube, requiring refactoring

@@ -1,0 +1,25 @@
+Q1: Do you work for a local dev team or a distributed dev team?
+A: I work in a team where all people work from home, but the vast majority are here in Belo Horizonte. But as some people are not here in the city, we can consider it a distributed team.
+
+Q2: Do any of your teammates work from abroad?
+A: Not currently. There are some cases but it is when people are traveling for tourism
+
+Q3: Does your dev team adopt a specific dev methodology such as Agile?
+A: No. My team in particular works providing consultancy and support to other areas of the company. But the other development teams use Scrum.
+
+Q4: What do you understand as being a code smell?
+A: Code smells are characteristics of codes that are not written in the best way, even when they work at the moment.
+
+Code smell can generate several future problems, such as bugs, security issues or even make the evolution and maintenance of the system hard.
+
+Q5: Are you concerned about adding code smells to the source code you produce?
+A: It depends on the situation. A practice in my current company culture is “done is better than perfect”. We have automated tools and code reviews, but depending on the situation, it is more important for the features to be in production.
+
+Q6: Do you believe that your teammates share the same concern?
+A: Yes, for sure! It is a pillar of the company culture
+
+Q7: You said your team uses automated tools: what tools?
+A: We are currently using Sonar to automatically scan bad smells.
+
+Q8: Do you run the tool while producing code, after the code is done and have to refactor it and/or in code you consume (for instance, from open source projects)?
+A: Normally the tool is used before a merge, during a code review. Does not run on project dependencies.

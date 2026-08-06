@@ -1,0 +1,29 @@
+Q1: Do you work for a local dev team or a distributed dev team?
+A: I work for a distributed dev team. We have members that live in the same country or same city, but overall the team is distributed.
+
+Q2: You said your team have members living in the same country, but do some of your teammates work from abroad?
+A: Yes, some of my teammates work from abroad as well. Our team is truly distributed, with members located in various countries around the world. Mostly from USA, Brazil and Argentina. But I've worked with people from Mumbai too. It's funny because I have teammates that are from Brazil but due to the easy way to work from anywhere, they're living in USA or Europe
+
+Q3: Does your dev team adopt a specific dev methodology such as Agile?
+A: Yes, we use a combination of development methodologies, including Kanban and Scrum. While we do have some Scrum elements like retro and standup meetings, we don't follow the complete Scrum framework, including all its meetings like sprint planning and sprint review.
+
+Q4: What do you understand as being a code smell?
+A: I understand by code smell, something that does not appear to be correct but somehow it's working. Or a piece of code that it's just pretty hard to read
+
+Q5: Are you concerned about adding code smells to the source code you produce?
+A: Sure I'm concerned
+
+Q6: Do you believe that your teammates share the same concern?
+A: No, I don't. As my work is more related to maintaining what we already have, sometimes I face codes that are almost impossible to understand. Sure I understand what is going on, but it may take a while. I think they're more focused on delivering what the client asked for, That's not wrong, but I think we should deliver in the best possible way.
+
+Q7: What do you believe they think about code smells?
+A: I think they know what they're doing, and they know when the solution is not the greatest and sometimes we have code smells, that's something normal.
+
+Q8: Do you use tools to detect code smells on the code you produce, consume or maintain?
+A: No. I only use ESlint and Prettier. Other projects use SonarQube, but not mine.
+
+Q9: Do you run the tool while producing code, after the code is done and have to refactor it and/or in code you consume (for instance, from open source projects)?
+A: While producing the code
+
+Q10: You said that you don't use tools to detect code smells. Why not?
+A: Not anything in particular. Because as I mentioned, Im use to work on projects that already have some time running, so I don’t know exactly why, maybe company culture

@@ -1,0 +1,26 @@
+Q1: Do you work for a local dev team or a distributed dev team?
+A: I work for a local dev team.
+
+Q2: Does your dev team adopt a specific dev methodology such as Agile?
+A: My team follows the scrum framework for agile development.
+
+Q3: What do you understand as being a code smell?
+A: I understand code smells as distinguishable patterns in code that are known to worsen its maintainability.
+
+Q4: Are you concerned about adding code smells to the source code you produce?
+A: Yes.
+
+Q5: Do you believe that your teammates share the same concern?
+A: No, at least not as much.
+
+Q6: What do you believe they think about code smells?
+A: I believe they think of them as a long list of "don't"s to not reproduce when writing code.
+
+Q7: Do you use tools to detect code smells on the code you produce, consume or maintain?
+A: I use ESLint with most default rules.
+
+Q8: Do you run the tool while producing code, after the code is done and have to refactor it and/or in code you consume (for instance, from open source projects)?
+A: I run it while producing code. I never thought about doing it in code I consume.
+
+Q9: So you don't use it after the code is done (by you or by any teammates)?
+A: I consider code as done only after any smells communicated by ESLint are resolved, so I don't run it again after that. However, I do run it again while reviewing code done by teammates to make sure this practice is being followed.

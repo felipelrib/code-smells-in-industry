@@ -1,0 +1,23 @@
+Q1: Do you work for a local dev team or a distributed dev team?
+A: Local dev team
+
+Q3: Does your dev team adopt a specific dev methodology such as Agile?
+A: I’d say no. We use some ideas, but don’t follow any agile methodology
+
+Q4: What do you understand as being a code smell?
+A: Are clues that the code is going to the wrong path. Like lack of standard, over engineering, long functions, obscure code, variables with unclear names.
+
+Q5: Are you concerned about adding code smells to the source code you produce?
+A: yes
+
+Q6: Do you believe that your teammates share the same concern?
+A: I believe so, it’s a central policy of the team
+
+Q7: Do you use tools to detect code smells on the code you produce, consume or maintain?
+A: no, we have integration tests, but I don’t know if this is included in code smells
+
+Q7: Why not?
+A: I don’t know if this applies to code smells. But, if it does, we have a jenkins with integration tests to identify some errors.
+
+Q8: Do you run this tool while producing code, after the code is done and have to refactor it and/or in code you consume (for instance, from open source projects)?
+A: we run the tests manually before delivering the final version. When we commit to the “online” version, automatically a test is run with the online version to verify again.

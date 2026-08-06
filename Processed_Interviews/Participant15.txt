@@ -1,0 +1,23 @@
+Q1: Do you work for a local dev team or a distributed dev team?
+A: I work for a distributed dev team
+
+Q2: Do your teammates work from abroad?
+A: no they don't
+
+Q3: Does your dev team adopt a specific dev methodology such as Agile?
+A: yeah, a mix of scrum and kanban
+
+Q4: What do you understand as being a code smell?
+A: certain code structures that may cause problems in the future
+
+Q5: Are you concerned about adding code smells to the source code you produce?
+A: yes, we do code reviews and automated linting in our project
+
+Q6: Do you believe that your teammates share the same concern?
+A: I believe so
+
+Q7: Do you use tools to detect code smells on the code you produce, consume or maintain?
+A: we use sonarqube for static code analysis / quality control
+
+Q8: Do you run this tool while producing code, after the code is done and have to refactor it and/or in code you consume (for instance, from open source projects)?
+A: mostly after the code is done

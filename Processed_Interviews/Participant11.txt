@@ -1,0 +1,34 @@
+Q1: Do you work for a local dev team or a distributed dev team?
+A: Distributed dev team
+
+Q2: Do your teammates work from abroad?
+A: Part of the team, yes
+
+Q3: Does your dev team adopt a specific dev methodology such as Agile?
+A: Yes, scrum to be specific
+
+Q4: What do you understand as being a code smell?
+A: A piece of code that left the code to future problems or possible bugs
+
+Or a code piece vulnerable to be possible bug/problem in future in better words
+
+Q5: Are you concerned about adding code smells to the source code you produce?
+A: Depends on the situations, but most of the cases yes
+
+Q6: In which situations are you not concerned?
+A: When the delivery value it's compromised by the technical solution of the code smell
+
+Q7: Do you believe that your teammates share the same concerns?
+A: Some of them yes
+
+Q8: For those that don't, what do you believe they think about code smells?
+A: not sure
+
+Q9: Do you use tools to detect code smells on the code you produce, consume or maintain?
+A: Yes
+
+Q10: What tool?
+A: SonarQube
+
+Q11: Do you run the tool while producing code, after the code is done and have to refactor it and/or in code you consume (for instance, from open source projects)?
+A: I run it after the code, and then refactor it

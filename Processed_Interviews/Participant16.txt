@@ -1,0 +1,23 @@
+Q1: Do you work for a local dev team or a distributed dev team?
+A: what’s the difference?
+
+Q2: If they all work in person or remotely
+A: local dev team then
+
+Q3: Does your dev team adopt a specific dev methodology such as Agile?
+A: yes
+
+Q4: What methodology?
+A: scrum
+
+Q5: What do you understand as being a code smell?
+A: something in the code that doesn't feel quite right
+
+Q6: Are you concerned about adding code smells to the source code you produce?
+A: yes, i don't want to lower the quality of my code
+
+Q7: Do you believe that your teammates share the same concern?
+A: yes I do
+
+Q8: Do you use tools to detect code smells on the code you produce, consume or maintain?
+A: i don't know of any tools that can help me detect code smells

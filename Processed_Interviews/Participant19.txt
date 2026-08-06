@@ -1,0 +1,26 @@
+Q1: Do you work for a local dev team or a distributed dev team?
+A: distributed dev team
+
+Q2: Do your teammates work from abroad?
+A: yes
+
+Q3: Does your dev team adopt a specific dev methodology such as Agile?
+A: Yes we use scrum
+
+Q4: What do you understand as being a code smell?
+A: Any clues that there is some kind of bad implementantion in the code
+
+Q5: Are you concerned about adding code smells to the source code you produce?
+A: Usually I always run sonar and ask other people what they think of the implementation before I even commit. So I’m not concerned about my code. I only get  concerned when im coding in a language or framework that I do not understand
+
+Q6: Do you believe that your teammates share the same concern?
+A: Yes
+
+Q7: Other than Sonar, do you use tools to detect code smells on the code you produce, consume or maintain?
+A: I do use lint and prettier
+
+Q8: A specific lint?
+A: I’ll have to look at which was adopted by my team. I’ll send you later
+
+Q8: Do you run these tools while producing code, after the code is done and have to refactor it and/or in code you consume (for instance, from open source projects)?
+A: While producing code. And I always refactor the code, even if they are from other teams

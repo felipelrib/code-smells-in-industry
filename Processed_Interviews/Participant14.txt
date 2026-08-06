@@ -1,0 +1,23 @@
+Q1: Do you work for a local dev team or a distributed dev team?
+A: Distributed
+
+Q2: Do your teammates work from abroad?
+A: Some of them, most are spread around Brazil
+
+Q3: Does your dev team adopt a specific dev methodology such as Agile?
+A: Yes, we use Scrum
+
+Q4: What do you understand as being a code smell?
+A: some code that can represent a future problem
+
+Q5: Are you concerned about adding code smells to the source code you produce?
+A: yes, that's why I try to follow the standards that were agreed with the team
+
+Q6: Do you believe that your teammates share the same concern?
+A: yes
+
+Q7: Do you use tools to detect code smells on the code you produce, consume or maintain?
+A: yes, right now we're using CodeClimate for that purpose
+
+Q8: Do you run this tool while producing code, after the code is done and have to refactor it and/or in code you consume (for instance, from open source projects)?
+A: we run after the code is done, in the pipeline that runs the deployment

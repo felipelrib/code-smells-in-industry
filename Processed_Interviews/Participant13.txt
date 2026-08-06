@@ -1,0 +1,29 @@
+Q1: Do you work for a local dev team or a distributed dev team?
+A: I work for a distributed development team
+
+Q2: Do your teammates work from abroad?
+A: One works in Brazil, two others are based in the US
+
+Q3: Does your dev team adopt a specific dev methodology such as Agile?
+A: As we are a really small team, we try to follow as much as we can the agile methodologies with small cycles and stuff. But I can’t say we work 100% of the time based on the agile methodology.
+
+Q4: What do you understand as being a code smell?
+A: A piece of code that isn’t following the best software engineering practices
+
+I personally think that it usually happens because of the need to ship features or fixes fast, but it can also happen for other reasons (like inexperienced software engineers and bad code reviews)
+
+Q5: Are you concerned about adding code smells to the source code you produce?
+A: Usually I try to avoid producing code with code smells
+
+Q6: Do you believe that your teammates share the same concern?
+A: Yeah I believe so
+
+Q7: Do you use tools to detect code smells on the code you produce, consume or maintain?
+A: On my current company, we mainly try to reduce the amount of code smells we produce through reviews, the only “tool” that I remind of that we use to to provide some warning about code smells practice is ESLINT with some specific rules (80% of our code is based on typescript)
+
+On my old company we used SonarQube for detecting code smells
+
+Q8: Do you run this tool while producing code, after the code is done and have to refactor it and/or in code you consume (for instance, from open source projects)?
+A: Usually we run eslint before any new pushes to main, so right after the new code is finished and before it is merged. If anything is caught by eslint, we fix the warning before merging.
+
+Not sure if I should be mentioning the way we did on my old company, but with them after making the pull request, we would run the sonarqube on the task’s branch and check for code smells, if any is caught, the person should fix it before asking for a review

@@ -1,0 +1,26 @@
+Q1: Do you work for a local dev team or a distributed dev team?
+A: distributed
+
+Q2: Do your teammates work from abroad?
+A: yes
+
+Q3: Does your dev team adopt a specific dev methodology such as Agile?
+A: Only kanban with meetings twice a week
+
+Q4: What do you understand as being a code smell?
+A: what a broad question. code without proper documentation. I believe that is the only thing
+
+Q5: Are you concerned about adding code smells to the source code you produce?
+A: yes
+
+Q6: Do you believe that your teammates share the same concern?
+A: some do, some dont. There is someone that codes like a crazy person (and it’s the most experienced, started in industry in the 80s)
+
+Q7: What do you believe this person thinks about code smells?
+A: They don't care as long as "it works"
+
+Q8: Do you use tools to detect code smells on the code you produce, consume or maintain?
+A: we only use tools to detect errors like clang-tidy, valgrind, cppcheck and address sanitizers
+
+Q9: Is there a reason not to use code smells detection tools?
+A: its nearly impossible to detect bad documentation in code. other than that, no.

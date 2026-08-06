@@ -1,0 +1,91 @@
+Q1: Do you work for a local dev team or a distributed dev team?
+A: I work remotely with an international team, we have people from several different countries.
+
+Q2: Does your dev team adopt a specific dev methodology such as Agile?
+A: Nothing very specific, but we do use some agile concepts. (this is a mostly senior team, so we mostly work alone on separate projects, so except for the daily standup we don't have many processes in place)
+
+Q3: What do you understand as being a code smell?
+A: In my opinion code smells are signs of readability issues or maintainability issues (where readability is the most important one).
+
+A rule of the thumb I like for detecting many code smells is by noticing the moment when a developer reading the code says something equivalent to "wtf", this is a sign that he lost the track of though while reading the code, which indicates that something was badly written and/or in need of a helpful comment for explaining the reasoning.
+
+Q4: Are you concerned about adding code smells to the source code you produce?
+A: Yes, I go through a lot of trouble to make sure my code remains as readable and well modularized as possible, so it is for example very common for me to have a refactoring PR before implementing a new feature just so the new feature doesn't make the code less readable.
+
+As a side note I also believe many people treat some pretty safe things as code smells, i.e. things that in theory could have an impact on readability of maintainability but in practice never do, I avoid trying to remove these because when I do I feel I am actually complicating my code more by doing it than by not doing it. As an example of such issues I can list: keeping the functions short or below an arbitrary number of lines, or making sure I am not using raw strings in places I could be using a constant.
+
+Q5: So, just to clarify, there are some code patterns (that could be interpreted as code smells) that you avoid refactoring since it could lead to worsen the readability, is that right?
+A: Yes exactly
+
+(I can go into the details of the two examples I gave if you think it would be useful)
+
+Q6: Thanks for clarifying. If you can provide some examples, that could be really helpful to explore your answer even further.
+A: So the example regarding the small functions is a great example of how attacking a supposedly code smell can lead to very bad results:
+
+I once worked on a codebase where they kept all functions to a small size by breaking the function into several functions with almost the same name, it looked like this:
+
+
+def sendFoo(args) {
+    // ... 19 lines of code ...
+    return this.sendingFoo(args)
+}
+
+def sendingFoo(args) {
+    // ... 17 lines of code ...
+    return new FooSender().send(args)
+}
+
+// And so on, there was one example with 6 function chained in this pattern
+
+
+And while they were worried about this 20 lines of code limit they missed a much more important code smell: The explicit forwarding of arguments: They had this args map with any number of values that was just forwarded ahead, so at any point in this chain of calls a new attribute could be inserted on args, or read from an extenal payload and merged into args and then at any other point in the chain one of the functions could read that argument. This made it extremely hard to track the source of each of those values.
+
+About the other example regarding the use of constants the issue is that we have situations like this:
+
+
+const GET_USERS_FROM_QUERY_PARAM = "from"
+
+// then on some other part of the code
+func GetUsers(ctx) {
+    var from = ctx.Query(GET_USERS_FROM_QUERY_PARAM)
+    var to = ctx.Query(GET_USERS_TO_QUERY_PARAM)
+    var nameLike = ctx.Query(GET_USERS_NAME_LIKE_QUERY_PARAM)
+    // ... do some stuff with from
+}
+
+
+Then from suppose a reader of this code is trying to validate if a request he is making to this endpoint is properly formatted or not, he will come to this code and instead of just instantly noticing that he is maybe doing a request with ?To= instead of to= he now needs to stop his train of thought, go to the definition of each of those constants and compare them with the request he is making.
+
+Also the constants often end up with some ugly names because they are things only used in a single place which means two things:
+
+- wherever they are defined there is probably hundreds other constants with very similar names, like GET_POSTS_FROM_QUERY_PARAM
+- they end up with long names that are not always clear, this GET_USERS_FROM_QUERY_PARAM is a good example: its an ambiguous sentence, are we getting the "from" query param of the user of are we getting the user from the query params?
+
+For this second issue a good rule of thumb I use is that I don't give names to things that are only used once.
+
+
+Q7: Got it, thanks for the great explanation! Regarding your concern on code smells, do you believe that your teammates share the same concern?
+A: To a degree yes, but I think that they are less sensitive to code smells than I am, and they often give a lot of importance to some of these code smells I mentioned that are not really useful to avoid in practice.
+
+Q8: What do you believe they think about code smells?
+A: On one hand they think these are bad things that should be removed, on the other they tend to follow very crude rules for what a code smell is, the simplest definitions are often more widely adopted, identified and enforced by leadership, which causes specially less experienced developers but also many senior developers to focus more on harmless code smells and don't even notice some of the big ones like chosing bad names, or not handling errors explicitly
+
+Q9: And, going back to yourself, do you use tools to detect code smells on the code you produce, consume or maintain?
+A: I always use linters, but I don't think they are particularly helpful with detecting code smells exactly because of the problem I described before: The simplest code smells to define are often the less harmful.
+
+And when we are talking about linters they are somewhat limited in comparison to humans, they can more easily detect the harmless  code smells, not the very important ones. And if you try to make them more verbose informing you of every possible thing that could or could not be a code smell you end up being forced to fix lots of harmless ones and lose time fighting the linter, so I prefer to configure my linters to only yield warnings when they detect something that is actually relevant as to avoid false positives.
+
+For detecting code smells code reviews are a lot more effective way of doing it.
+
+Q10: Got it. Regarding these linters, which ones, specifically?
+A: I work with Golang so I use go vet and staticcheck, I avoid using golint and errcheck because these 2 are too verbose and will often bring me more trouble than solutions
+
+Q11: And do you run these tools while producing code, after the code is done and have to refactor it and/or in code you consume (for instance, from open source projects)?
+A: I am not sure I get the second part of the question about running the tools on code I consume.
+
+But I will usually run these tools as often as I can: My IDE will run go vet automatically for me all the time and highlight any issues, whenever I run tests I also run both linters, I usually also run the linters before commiting and/or pushing changes and finally I also run them on the CI pipeline so it is not possible to merge PRs if there are linter complaints
+
+Q12: For instance if you use the tools in libraries you consume
+A: I see, no I don't, since third party code is not something I usually am willing to fix
+
+If for instance I need to copy and paste some third party code into my own code, or alternatively if there is some code being generated by an external tool I prefer to add the whole directory with this code that was not written by me/by my team into a list of ignored files for the linters whenever possible.
