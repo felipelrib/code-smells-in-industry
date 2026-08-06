@@ -1,8 +1,10 @@
 # Interview Protocol
 
-Structured interview protocol used in the study. Interviews were conducted individually
-via Telegram Messenger. Depending on the answers, the interviewer asked the clarification
-and follow-up questions listed below.
+Structured interview protocol used in the study. Interviews were conducted individually,
+by text, via Telegram, WhatsApp, or LinkedIn, in Portuguese or English according to the
+interviewee's preference; answers given in Portuguese were translated into English during
+pre-processing. Depending on the answers, the interviewer asked the clarification and
+follow-up questions listed below.
 
 ## Background Questions
 
