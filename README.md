@@ -8,7 +8,7 @@ preliminary work published at QUATIC 2024
 from 7 to 21 interviewees.
 
 We interviewed 21 software developers from Brazil, Mexico, and the United States following
-a six-question structured protocol, and analyzed the interview texts with thematic
+a six-question semi-structured protocol, and analyzed the interview texts with thematic
 synthesis, extracting 80 unique codes organized into four taxonomies (one per core
 question).
 

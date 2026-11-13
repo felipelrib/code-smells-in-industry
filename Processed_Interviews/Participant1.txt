@@ -17,7 +17,7 @@ Q6: Do you run these tools while producing code, after the code is done and have
 A: I only run linters and refactor any code smell that might be pointed out after the code is done (sometimes, only after the code was tested by the unit tests); I do not run any linting or any testing whatsoever for code I consume (third party, open source projects, etc.) as part of a personal policy of not maintaining code that do not belong to me and/or I did not produce. If I do not trust the code I'm using or consuming, then I shouldn't be using it
 
 Q7: Do you work for a local dev team or a distributed dev team?
-A: Local vc diz, todo mundo é do brasil? (to be translated)
+A: By local you mean, everyone is from Brazil?
 
 Q8: With "local" I mean everyone is working on-site, opposed to remote with people from different places (abroad or not)
 A: I work for a distributed dev team. The team has the option to work from office, but many employees are not from the same state the office is located (me included)

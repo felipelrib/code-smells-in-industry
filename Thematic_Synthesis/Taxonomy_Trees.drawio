@@ -1055,7 +1055,7 @@
         <mxCell id="w_vmCMJXvi-yE2iVOwso-8" edge="1" parent="1" source="37f61EAgMnRGkbP77CiB-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;dashed=1;dashPattern=8 8;" target="E_eUb01cHb7cLPogkHdJ-1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="37f61EAgMnRGkbP77CiB-6" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=14;fillColor=#DAE8FC;spacingTop=5;fontStyle=1;fontSize=16;" value="Structured interview&lt;br style=&quot;font-size: 16px;&quot;&gt;(6 major questions)" vertex="1">
+        <mxCell id="37f61EAgMnRGkbP77CiB-6" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=14;fillColor=#DAE8FC;spacingTop=5;fontStyle=1;fontSize=16;" value="Semi-structured interview&lt;br style=&quot;font-size: 16px;&quot;&gt;(6 major questions)" vertex="1">
           <mxGeometry height="80" width="135" x="110" y="430" as="geometry" />
         </mxCell>
         <mxCell id="w_vmCMJXvi-yE2iVOwso-9" edge="1" parent="1" source="cAj1wVFsCWHxr6bCDGgh-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;dashPattern=8 8;" target="E_eUb01cHb7cLPogkHdJ-3">
