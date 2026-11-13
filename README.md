@@ -9,8 +9,9 @@ from 7 to 21 interviewees.
 
 We interviewed 21 software developers from Brazil, Mexico, and the United States following
 a six-question semi-structured protocol, and analyzed the interview texts with thematic
-synthesis, extracting 80 unique codes organized into four taxonomies (one per core
-question).
+synthesis, extracting 80 codes organized into four taxonomies (one per core question).
+Codes are counted per question: the label *Company culture* appears in two taxonomies,
+so the 80 codes have 79 distinct labels.
 
 ## Contents
 
